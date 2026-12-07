@@ -1,7 +1,7 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 
     const SUPABASE_URL = 'https://bnlbgtqrewepqnlswjai.supabase.co';
-    const SUPABASE_KEY = 'https://bnlbgtqrewepqnlswjai.supabase.co';
+    const SUPABASE_KEY = 'sb_publishable_ZNDMse00F1fLNYVwCWOt5g_0evCBhhj';
     const TABLE = 'speedmais_app_state';
     const ROW_ID = 'main';
 
